@@ -261,7 +261,7 @@ export const content: Record<Lang, Content> = {
         },
         {
           name: "Interactive Web Apps & 3D Games",
-          desc: "Building systems like ISAN OF EMPIRES (3D WebGPU RTS on Cloudflare Durable Objects), NexaTerm (Tauri/Rust SSH workstation), and Dipbomber.",
+          desc: "Building systems like ISAN OF EMPIRES (3D WebGPU RTS on Cloudflare Durable Objects), NexaTerm (Tauri/Rust SSH workstation), AURA-Hunter (Electron AI usage HUD & desktop pet), and Dipbomber.",
         },
       ],
     },
@@ -328,6 +328,11 @@ export const content: Record<Lang, Content> = {
           label: "Open Source",
           desc: "Windows SSH, SFTP & Multi-Exec Workstation (Tauri 2 + Rust)",
           images: ["SFTP File Manager", "Multi-Execution", "Split Terminal & SSH"],
+        },
+        {
+          label: "Open Source",
+          desc: "Windows AI Usage Monitor & Desktop Nen Pet (Electron · Live Telemetry + TPS)",
+          images: ["Quota & 7-Day Stats", "AI Chat & Desktop Pet", "Hunter Field Journal"],
         },
       ],
     },
@@ -467,7 +472,7 @@ export const content: Record<Lang, Content> = {
         },
         {
           name: "เว็บแอป & เกม 3 มิติ",
-          desc: "พัฒนาระบบอย่างเกมวางแผน 3 มิติ ISAN OF EMPIRES บน Cloudflare Durable Objects, โปรแกรม NexaTerm (Tauri + Rust) และ Dipbomber",
+          desc: "พัฒนาระบบอย่างเกมวางแผน 3 มิติ ISAN OF EMPIRES บน Cloudflare Durable Objects, โปรแกรม NexaTerm (Tauri + Rust), AURA-Hunter และ Dipbomber",
         },
       ],
     },
@@ -534,6 +539,11 @@ export const content: Record<Lang, Content> = {
           label: "โอเพนซอร์ส",
           desc: "โปรแกรมเทอร์มินัล SSH, SFTP และสั่งงานหลายเซิร์ฟเวอร์สำหรับ Windows (Tauri 2 + Rust)",
           images: ["จัดการไฟล์ SFTP", "สั่งงานหลายเซิร์ฟเวอร์", "เทอร์มินัลและ SSH"],
+        },
+        {
+          label: "โอเพนซอร์ส",
+          desc: "วิดเจ็ตเช็คโควตา AI (Gemini/Claude), กราฟ TPS และมาสคอตบน Taskbar (Electron)",
+          images: ["โควตาและสถิติ 7 วัน", "แชทออร่าและมาสคอต", "AURA-Hunter HUD"],
         },
       ],
     },

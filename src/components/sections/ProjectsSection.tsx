@@ -142,6 +142,26 @@ const projectMeta = [
     href: "https://nexaterm.pages.dev/",
     accent: "#38BDF8",
   },
+  {
+    num: "07",
+    title: "AURA-Hunter",
+    images: [
+      {
+        src: "/assets/images/projects/aura-telemetry.jpg",
+        alt: "AURA-Hunter real-time AI model quota, TPS speed graph, and 7-day field stats",
+      },
+      {
+        src: "/assets/images/projects/aura-companion.jpg",
+        alt: "AURA-Hunter AI chat and Hunter x Pet desktop Nen companion modes",
+      },
+      {
+        src: "/assets/images/projects/aura-cover.jpg",
+        alt: "AURA-Hunter Antigravity Usage Monitor and Taskbar Desktop Pet overview",
+      },
+    ],
+    href: "https://aura-hunter.pages.dev/",
+    accent: "#34D399",
+  },
 ];
 
 export const ProjectsSection: React.FC = () => {
@@ -193,16 +213,16 @@ const ProjectCard: React.FC<{ project: Project, index: number, totalCards: numbe
   });
   
   // Create stacking effect where earlier cards scale down slightly as user scrolls down
-  const targetScale = 1 - (totalCards - 1 - index) * 0.03;
+  const targetScale = 1 - (totalCards - 1 - index) * 0.025;
   const scale = useTransform(scrollYProgress, [0, 1], [1, targetScale]);
   
-  const topOffset = 88 + (index * 22); // Keep 6 stacked cards comfortably inside the viewport
+  const topOffset = 72 + (index * 18); // Keep 7 stacked cards comfortably inside the viewport
 
   return (
-    <div ref={cardRef} className="h-[85vh] sticky flex items-center justify-center w-full" style={{ top: `${topOffset}px` }}>
+    <div ref={cardRef} className="h-[80vh] sticky flex items-center justify-center w-full" style={{ top: `${topOffset}px` }}>
       <motion.div 
         style={{ scale }}
-        className="w-full h-full max-h-[800px] bg-bg-primary border-2 border-border-primary rounded-[40px] sm:rounded-[50px] md:rounded-[60px] p-4 sm:p-6 md:p-8 flex flex-col gap-6 shadow-2xl relative overflow-hidden"
+        className="w-full h-full max-h-[760px] bg-bg-primary border-2 border-border-primary rounded-[40px] sm:rounded-[50px] md:rounded-[60px] p-4 sm:p-6 md:p-8 flex flex-col gap-6 shadow-2xl relative overflow-hidden"
         transition={{ type: 'spring', stiffness: 260, damping: 28 }}
         whileHover={{ borderColor: project.accent }}
       >
